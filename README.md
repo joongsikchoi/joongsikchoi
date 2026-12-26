@@ -20,12 +20,6 @@
 | [포트폴리오 웹사이트](https://github.com/joongsikchoi/react-portfolio-website) | 방명록과 중첩 라우팅을 구현한 개인 사이트 | React, JSON Server |
 | [영화관 예매](https://github.com/joongsikchoi/java-cinema-booking) | 좌석 선택, 할인, 영수증 저장이 되는 콘솔 프로그램 | Java |
 
-## 연구
-
-| 주제 | 내용 | 기술 |
-|---|---|---|
-| [COPD 폐확산능 연구](https://github.com/joongsikchoi/gse47460-copd-dlco) | 공개 폐조직 유전자 발현 자료(GSE47460) 분석 코드와 결과. 논문 준비 중 | R, Python |
-
 ## 사용 기술
 
 | 분야 | 기술 |
