@@ -9,7 +9,7 @@
 <a href="https://github.com/joongsikchoi/alpha-academy-web"><img src="https://raw.githubusercontent.com/joongsikchoi/alpha-academy-web/main/docs/home.png" width="640" alt="Alpha Academy 홈 화면"></a>
 
 유명 투자자 6인의 AI 페르소나로 투자 기준을 배우는 주식 교육 서비스입니다. 5인 팀의 팀장으로 백엔드와 배포를 맡았고, 가천대 P-프로젝트 **우수상**을 받았습니다.
-`FastAPI` `React` `MySQL` `AWS` `Docker` · [서비스 보기](https://alpha-academy.duckdns.org) (매일 09시~18시경 운영)
+`FastAPI` `React` `MySQL` `AWS` `Docker` · [시연 영상](https://joongsikchoi.github.io/alpha-academy-web/) · [서비스 보기](https://alpha-academy.duckdns.org) (매일 09시~18시경 운영)
 
 ## 다른 프로젝트
 
