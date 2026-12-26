@@ -15,8 +15,8 @@
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [합격하나](https://github.com/joongsikchoi/hana-esg-platform) | ESG 실천을 금융 혜택으로 바꾸는 플랫폼. 하나 청년 금융인재 양성 프로젝트 본선 진출, 팀장 | Express, MongoDB, FastAPI |
-| [HalluCover](https://github.com/joongsikchoi/hallucover) | AI 오류로 생기는 배상 위험을 보험료로 계산하는 프로그램. 삼성화재 리스크관리 경진대회, 팀장 | Python, PyQt6 |
+| [합격하나](https://github.com/joongsikchoi/hana-esg-platform) | ESG 실천을 금융 혜택으로 바꾸는 플랫폼. 하나 청년 금융인재 양성 프로젝트 본선 진출, 팀장 · 백엔드 | Express, MongoDB, FastAPI |
+| [HalluCover](https://github.com/joongsikchoi/hallucover) | AI 오류로 생기는 배상 위험을 보험료로 계산하는 프로그램. 삼성화재 리스크관리 경진대회, 팀장 · 백엔드 | Python, PyQt6 |
 | [포트폴리오 웹사이트](https://github.com/joongsikchoi/react-portfolio-website) | 방명록과 중첩 라우팅을 구현한 개인 사이트 | React, JSON Server |
 | [영화관 예매](https://github.com/joongsikchoi/java-cinema-booking) | 좌석 선택, 할인, 영수증 저장이 되는 콘솔 프로그램 | Java |
 
